@@ -11,3 +11,7 @@ def test_celsius_to_fahrenheit_boiling():
 
 def test_fahrenheit_to_celsius_freezing():
     assert fahrenheit_to_celsius(32) == 0
+
+
+def test_fahrenheit_to_celsius_boiling():
+    assert fahrenheit_to_celsius(212) == 100
